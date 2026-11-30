@@ -2,11 +2,11 @@
  * Conference Data
  * This file contains all conference information.
  * Auto-updated from official conference sources
- * Last updated: 2026-11-23T18:24:32Z
+ * Last updated: 2026-11-30T19:29:32Z
  */
 
 const CONFERENCES_DATA = {
-	"lastUpdated": "2026-11-23T18:24:32Z",
+	"lastUpdated": "2026-11-30T19:29:32Z",
 	"conferences": [
 			{
 				"id": "eacl-2028",
@@ -356,7 +356,7 @@ const CONFERENCES_DATA = {
 				"deadlines": [
 					{
 						"type": "paper",
-						"label": "Paper Submission",
+						"label": "ARR Submission Deadline",
 						"date": "2027-01-04T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -365,7 +365,7 @@ const CONFERENCES_DATA = {
 					{
 						"type": "conference",
 						"label": "Main Conference",
-						"date": "2027-08-17",
+						"date": "2027-08-20",
 						"endDate": "2027-08-22",
 						"status": "upcoming",
 						"estimated": false,
@@ -378,11 +378,7 @@ const CONFERENCES_DATA = {
 					"author": "https://2027.aclweb.org/calls/main/",
 					"faq": "https://2027.aclweb.org/faq"
 				},
-				"info": {
-					"pageLimit": "8 pages + unlimited references",
-					"reviewType": "Double-blind",
-					"submissionFormat": "PDF"
-				},
+				"info": {},
 				"notes": []
 			},
 			{
@@ -2668,74 +2664,6 @@ const CONFERENCES_DATA = {
 					"Supplementary material violation (improved method, updated PDF)",
 					"Plagiarism or academic dishonesty"
 				],
-				"notes": []
-			},
-			{
-				"id": "bmvc-2026",
-				"name": "BMVC",
-				"fullName": "British Machine Vision Conference",
-				"year": 2026,
-				"category": "cv",
-				"website": "https://bmvc2026.bmva.org/",
-				"brandColor": "#1D4ED8",
-				"location": {
-					"city": "Lancaster",
-					"country": "UK",
-					"flag": "🇬🇧",
-					"venue": null
-				},
-				"deadlines": [
-					{
-						"type": "abstract",
-						"label": "Abstract Submission",
-						"date": "2026-05-22T23:59:00-12:00",
-						"status": "passed",
-						"estimated": false
-					},
-					{
-						"type": "paper",
-						"label": "Paper Submission",
-						"date": "2026-05-29T23:59:00-12:00",
-						"status": "passed",
-						"estimated": false
-					},
-					{
-						"type": "supplementary",
-						"label": "Supplementary Material Submission",
-						"date": "2026-05-29T23:59:00-12:00",
-						"status": "passed",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Author Notification",
-						"date": "2026-08-07T23:59:00-12:00",
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "camera",
-						"label": "Camera-Ready Paper Deadline",
-						"date": "2026-08-28T23:59:00-12:00",
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "conference",
-						"label": "Main Conference",
-						"date": "2026-11-23",
-						"endDate": "2026-11-26",
-						"status": "upcoming",
-						"estimated": false
-					}
-				],
-				"links": {
-					"official": "https://bmvc2026.bmva.org/",
-					"author": "https://bmvc2026.bmva.org/calls/call-for-papers/",
-					"dates": "https://bmvc2026.bmva.org/dates/"
-				},
-				"info": {},
-				"deskRejectReasons": [],
 				"notes": []
 			},
 			{
