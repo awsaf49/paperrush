@@ -31,11 +31,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://awsaf49.github.io/paperrush/conferences/icip-2027/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://awsaf49.github.io/paperrush/conferences/interspeech-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -51,7 +46,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://awsaf49.github.io/paperrush/conferences/iccv-2027/</loc>
+    <loc>https://awsaf49.github.io/paperrush/conferences/icip-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -142,6 +137,11 @@
   </url>
   <url>
     <loc>https://awsaf49.github.io/paperrush/conferences/eccv-2028/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://awsaf49.github.io/paperrush/conferences/iccv-2029/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

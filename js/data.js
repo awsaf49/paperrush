@@ -2,12 +2,77 @@
  * Conference Data
  * This file contains all conference information.
  * Auto-updated from official conference sources
- * Last updated: 2026-11-30T19:29:32Z
+ * Last updated: 2026-12-07T19:45:02Z
  */
 
 const CONFERENCES_DATA = {
-	"lastUpdated": "2026-11-30T19:29:32Z",
+	"lastUpdated": "2026-12-07T19:45:02Z",
 	"conferences": [
+			{
+				"id": "iccv-2029",
+				"name": "ICCV",
+				"fullName": "International Conference on Computer Vision",
+				"year": 2029,
+				"category": "cv",
+				"website": "",
+				"brandColor": "#FF4500",
+				"location": {
+					"city": "TBD",
+					"country": "TBD",
+					"flag": "🌍",
+					"venue": null
+				},
+				"deadlines": [],
+				"links": {
+					"previousEdition": "https://iccv.thecvf.com/Conferences/2027"
+				},
+				"info": {},
+				"notes": [],
+				"isEstimated": true,
+				"datesTBD": true
+			},
+			{
+				"id": "aaai-2028",
+				"name": "AAAI",
+				"fullName": "AAAI Conference on Artificial Intelligence",
+				"year": 2028,
+				"category": "ml",
+				"website": "",
+				"brandColor": "#00008B",
+				"location": {
+					"city": "TBD",
+					"country": "TBD",
+					"flag": "🌍",
+					"venue": null
+				},
+				"deadlines": [
+					{
+						"type": "abstract",
+						"label": "Abstract Submission",
+						"date": "2027-07-21T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": true
+					},
+					{
+						"type": "paper",
+						"label": "Paper Submission",
+						"date": "2027-07-28T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": true
+					}
+				],
+				"links": {
+					"previousEdition": "https://aaai.org/conference/aaai/aaai-27"
+				},
+				"info": {},
+				"notes": [
+					"Approximate dates inferred from the 2027 submission cycle."
+				],
+				"isEstimated": true,
+				"datesTBD": false
+			},
 			{
 				"id": "eacl-2028",
 				"name": "EACL",
@@ -80,6 +145,40 @@ const CONFERENCES_DATA = {
 				"info": {},
 				"notes": [
 					"Approximate dates inferred from the 2026 submission cycle."
+				],
+				"isEstimated": true,
+				"datesTBD": false
+			},
+			{
+				"id": "icra-2028",
+				"name": "ICRA",
+				"fullName": "IEEE International Conference on Robotics and Automation",
+				"year": 2028,
+				"category": "robotics",
+				"website": "",
+				"brandColor": "#DB2777",
+				"location": {
+					"city": "TBD",
+					"country": "TBD",
+					"flag": "🌍",
+					"venue": null
+				},
+				"deadlines": [
+					{
+						"type": "paper",
+						"label": "Paper Submission",
+						"date": "2027-09-16T23:59:00-08:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": true
+					}
+				],
+				"links": {
+					"previousEdition": "https://2027.ieee-icra.org"
+				},
+				"info": {},
+				"notes": [
+					"Approximate dates inferred from the 2027 submission cycle."
 				],
 				"isEstimated": true,
 				"datesTBD": false
@@ -363,13 +462,84 @@ const CONFERENCES_DATA = {
 						"estimated": false
 					},
 					{
+						"type": "event",
+						"label": "Reviewer Registration Deadline",
+						"date": "2027-01-06T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "rebuttal",
+						"label": "Author Response Period",
+						"date": "2027-02-14T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "event",
+						"label": "ARR Reviews & Meta-reviews Available",
+						"date": "2027-03-09T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "event",
+						"label": "Commitment Deadline",
+						"date": "2027-03-15T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "notification",
+						"label": "Notification of Acceptance",
+						"date": "2027-05-07T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "event",
+						"label": "Withdrawal Deadline",
+						"date": "2027-05-21T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "camera",
+						"label": "Camera-Ready Deadline",
+						"date": "2027-05-21T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "tutorial",
+						"label": "Tutorials",
+						"date": "2027-08-17T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "workshop",
+						"label": "Workshops",
+						"date": "2027-08-18T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
 						"type": "conference",
 						"label": "Main Conference",
-						"date": "2027-08-20",
-						"endDate": "2027-08-22",
+						"date": "2027-08-20T23:59:00-12:00",
+						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					}
 				],
 				"links": {
@@ -1404,46 +1574,247 @@ const CONFERENCES_DATA = {
 				"fullName": "IEEE International Conference on Image Processing",
 				"year": 2027,
 				"category": "cv",
-				"website": "https://2027.ieeeicip.org/",
+				"website": "https://2027.ieeeicip.org",
 				"brandColor": "#1E90FF",
 				"location": {
 					"city": "Singapore",
 					"country": "Singapore",
 					"flag": "🇸🇬",
-					"venue": null
+					"venue": "Sands Expo and Convention Centre"
 				},
 				"deadlines": [
 					{
-						"type": "paper",
-						"label": "Paper Submission",
-						"date": "2027-02-04T23:59:00-12:00",
+						"type": "event",
+						"label": "Special Session Proposal Deadline",
+						"date": "2027-02-24",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "tutorial",
+						"label": "Tutorial, Short Course, ETON talk & Grand Challenge Proposal Deadline",
+						"date": "2027-02-24",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Special Session Proposal Acceptance Notification",
+						"date": "2027-03-19",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "paper",
-						"label": "OJSP Paper Submission",
-						"date": "2027-02-11T23:59:00-12:00",
+						"label": "Regular & Special Session Paper Submission Deadline",
+						"date": "2027-03-31",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "paper",
-						"label": "SPS Journal Paper Presentation Request",
-						"date": "2027-05-13T23:59:00-12:00",
+						"label": "Open Journal of Signal Processing Paper Submission Deadline",
+						"date": "2027-03-31",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Tutorial, Short Course, ETON talk & Grand Challenge Acceptance Notification",
+						"date": "2027-04-09",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "workshop",
+						"label": "Satellite Workshop Proposals Deadline",
+						"date": "2027-04-14",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Notification of Satellite Workshop Acceptance",
+						"date": "2027-04-23",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "event",
+						"label": "Reviews Made Available to Authors",
+						"date": "2027-06-25T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "rebuttal",
+						"label": "Author Rebuttal Deadline",
+						"date": "2027-07-07",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Regular Paper Acceptance Notification",
+						"date": "2027-08-06",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Journal Track Paper Acceptance Notification",
+						"date": "2027-08-06",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "workshop",
+						"label": "Satellite Workshop Paper Submission Deadline",
+						"date": "2027-08-11",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "event",
+						"label": "Journal Presentation Request Deadline",
+						"date": "2027-08-11",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "paper",
+						"label": "Grand Challenge Paper Submission",
+						"date": "2027-08-11",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "abstract",
-						"label": "One-Page Abstract Submission",
-						"date": "2027-05-20T23:59:00-12:00",
+						"label": "Industry Demo First Round Abstract Submission Deadline",
+						"date": "2027-08-11",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Journal Paper Presentation Request Notification",
+						"date": "2027-08-20",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "abstract",
+						"label": "Regular Paper and Journal Paper Registration Deadline",
+						"date": "2027-08-25",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Industry Demo First Round Abstract Notification of Acceptance",
+						"date": "2027-08-27",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Satellite Workshop Paper Acceptance Notification",
+						"date": "2027-08-27",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Grand Challenge Paper Acceptance Notification",
+						"date": "2027-09-08",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "supplementary",
+						"label": "Industry Demo Second Round Video Submission Deadline",
+						"date": "2027-09-08",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "workshop",
+						"label": "Satellite Workshop Final Paper Submission Deadline",
+						"date": "2027-09-15",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "paper",
+						"label": "Grand Challenge Final Paper Submission Deadline",
+						"date": "2027-09-15",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "notification",
+						"label": "Final Industry Demo Notification of Acceptance/Rejection",
+						"date": "2027-09-15",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "workshop",
+						"label": "Grand Challenge, Satellite Workshop, and Demo Author Registration Deadline",
+						"date": "2027-09-29",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "conference",
@@ -1456,12 +1827,17 @@ const CONFERENCES_DATA = {
 					}
 				],
 				"links": {
-					"official": "https://2027.ieeeicip.org/",
-					"dates": "https://2027.ieeeicip.org/"
+					"official": "https://2027.ieeeicip.org",
+					"author": "https://2027.ieeeicip.org/call-for-papers/",
+					"dates": "https://2027.ieeeicip.org/important-dates/",
+					"registration": "https://2027.ieeespsummit.org/registration-rates-and-options/"
 				},
-				"info": {},
-				"notes": [],
-				"isEstimated": true
+				"info": {
+					"pageLimit": "5 pages + Up to five (5) pages for technical content and one (1) optional sixth page containing only references. Open Journal of Signal Processing option allows up to eight (8) pages plus one page for references.",
+					"reviewType": "Double-anonymous",
+					"submissionFormat": "PDF"
+				},
+				"notes": []
 			},
 			{
 				"id": "iclr-2027",
@@ -1941,49 +2317,104 @@ const CONFERENCES_DATA = {
 				"fullName": "International Joint Conference on Artificial Intelligence",
 				"year": 2027,
 				"category": "ml",
-				"website": "",
+				"website": "https://2027.ijcai.org",
 				"brandColor": "#C41E3A",
 				"location": {
-					"city": "TBD",
-					"country": "TBD",
-					"flag": "🌍",
+					"city": "Kyoto",
+					"country": "Japan",
+					"flag": "🇯🇵",
 					"venue": null
 				},
 				"deadlines": [
 					{
 						"type": "abstract",
 						"label": "Abstract Submission",
-						"date": "2027-01-12T23:59:00-12:00",
+						"date": "2027-01-04T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false
 					},
 					{
 						"type": "paper",
 						"label": "Paper Submission",
-						"date": "2027-01-19T23:59:00-12:00",
+						"date": "2027-01-11T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false
 					},
 					{
-						"type": "paper",
-						"label": "Non Primary Paper Payment Deadline",
-						"date": "2027-01-26T23:59:00-12:00",
+						"type": "notification",
+						"label": "Summary Reject Notification",
+						"date": "2027-02-25T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false
+					},
+					{
+						"type": "rebuttal",
+						"label": "Author Response Period",
+						"date": "2027-03-30T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "notification",
+						"label": "Paper Notification",
+						"date": "2027-04-21T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "camera",
+						"label": "Camera-Ready Deadline",
+						"date": "2027-05-07T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "conference",
+						"label": "Main Conference",
+						"date": "2027-08-07",
+						"endDate": "2027-08-13",
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
 					}
 				],
 				"links": {
-					"previousEdition": "https://2026.ijcai.org"
+					"official": "https://2027.ijcai.org",
+					"submission": "https://2027.ijcai.org/ijcai-2027-submission-process/",
+					"template": "https://www.ijcai.org/authors_kit",
+					"authorGuide": "https://2027.ijcai.org/ijcai-2027-submission-process/",
+					"author": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+					"dates": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+					"faq": "https://2027.ijcai.org/author-response-faq"
 				},
-				"info": {},
-				"notes": [
-					"Approximate dates inferred from the 2026 submission cycle."
+				"info": {
+					"pageLimit": "7 pages + plus up to 2 additional pages with references (9 pages in total)",
+					"reviewType": "Double-blind",
+					"submissionFormat": "PDF",
+					"satelliteEvent": "Hengqin, China, from August 15-17, 2027"
+				},
+				"deskRejectReasons": [
+					"Overlength papers",
+					"Violation of IJCAI 2027 style",
+					"Anonymity violation",
+					"Failed reciprocal review compliance",
+					"Ethical violations flagged and not resolved",
+					"Dual submissions",
+					"Conflict of interest policy breach",
+					"Papers not presented in person",
+					"Summary rejection",
+					"Placeholder abstracts used",
+					"Co-author missing registration or info",
+					"Failed to designate reciprocal reviewer",
+					"Reciprocal reviewer failed responsibilities"
 				],
-				"isEstimated": true,
-				"datesTBD": false
+				"notes": []
 			},
 			{
 				"id": "interspeech-2027",
@@ -2002,35 +2433,17 @@ const CONFERENCES_DATA = {
 				"deadlines": [
 					{
 						"type": "event",
-						"label": "Sponsorship Early Pricing Deadline",
-						"date": "2026-10-31",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
-						"label": "Challenge Proposal Deadline",
-						"date": "2026-11-03",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
-						"label": "Special Session Proposal Deadline",
-						"date": "2026-11-10",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
-						"label": "Satellite Event Proposal Deadline",
+						"label": "Satellite Events Deadline",
 						"date": "2027-01-08",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "event",
+						"label": "Submission opens",
+						"date": "2027-01-19",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false,
@@ -2056,7 +2469,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "event",
-						"label": "Paper Update",
+						"label": "Paper update",
 						"date": "2027-02-16",
 						"endDate": null,
 						"status": "upcoming",
@@ -2065,7 +2478,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "event",
-						"label": "Show & Tell Proposal Deadline",
+						"label": "Show & Tell Deadline",
 						"date": "2027-03-09",
 						"endDate": null,
 						"status": "upcoming",
@@ -2074,7 +2487,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "notification",
-						"label": "Acceptance Notification",
+						"label": "Author Notification",
 						"date": "2027-06-02",
 						"endDate": null,
 						"status": "upcoming",
@@ -2102,20 +2515,24 @@ const CONFERENCES_DATA = {
 				],
 				"links": {
 					"official": "https://interspeech2027.org",
-					"author": "https://interspeech2027.org/calls/call_for_papers/"
+					"submission": "https://interspeech2027.org/for_authors/submit-a-paper/",
+					"template": "https://www.overleaf.com/latex/templates/interspeech-paper-kit/svqkgcpdbxfg",
+					"authorGuide": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+					"author": "https://interspeech2027.org/calls/call_for_papers/",
+					"dates": "https://interspeech2027.org/calls/call_for_papers/"
 				},
 				"info": {
+					"pageLimit": "6 pages + 6 pages for regular papers, 10 pages for long papers",
 					"reviewType": "Double-blind",
-					"indexing": "Web of Science, Scopus, ISI, Engineering Index, Google Scholar",
-					"organizer": "International Speech Communication Association (ISCA)",
-					"expectedAttendees": "2,000+ participants",
-					"presentationTypes": "oral, poster, technological tool demonstration",
-					"generalChairs": "Plinio A. Barbosa (UNICAMP), Sandra Madureira (PUCSP), Christopher Shulby (Personality AI)",
-					"note": "First time Interspeech is held in South America",
-					"conference": "Interspeech 2027",
-					"firstTimeInSouthAmerica": true,
-					"presentationFormats": "oral, poster, and technological tool demonstration sessions"
+					"submissionFormat": "PDF"
 				},
+				"deskRejectReasons": [
+					"Failure to use the LaTeX template",
+					"Exceeding two paper submissions as first author",
+					"Papers entirely developed or written by AI",
+					"Papers citing non-existing references",
+					"Missing mandatory Generative AI Use Disclosure section"
+				],
 				"notes": []
 			},
 			{
