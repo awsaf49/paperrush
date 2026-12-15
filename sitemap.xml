@@ -26,6 +26,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://awsaf49.github.io/paperrush/conferences/kdd-2027/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://awsaf49.github.io/paperrush/conferences/colt-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -72,11 +77,6 @@
   </url>
   <url>
     <loc>https://awsaf49.github.io/paperrush/conferences/wacv-2028/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://awsaf49.github.io/paperrush/conferences/kdd-2028/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -2,11 +2,11 @@
  * Conference Data
  * This file contains all conference information.
  * Auto-updated from official conference sources
- * Last updated: 2026-12-07T19:45:02Z
+ * Last updated: 2026-12-15T01:56:52Z
  */
 
 const CONFERENCES_DATA = {
-	"lastUpdated": "2026-12-07T19:45:02Z",
+	"lastUpdated": "2026-12-15T01:56:52Z",
 	"conferences": [
 			{
 				"id": "iccv-2029",
@@ -209,6 +209,64 @@ const CONFERENCES_DATA = {
 				],
 				"links": {
 					"previousEdition": "https://2027.naacl.org"
+				},
+				"info": {},
+				"notes": [
+					"Approximate dates inferred from the 2027 submission cycle."
+				],
+				"isEstimated": true,
+				"datesTBD": false
+			},
+			{
+				"id": "wacv-2028",
+				"name": "WACV",
+				"fullName": "Winter Conference on Applications of Computer Vision",
+				"year": 2028,
+				"category": "cv",
+				"website": "",
+				"brandColor": "#4169E1",
+				"location": {
+					"city": "TBD",
+					"country": "TBD",
+					"flag": "🌍",
+					"venue": null
+				},
+				"deadlines": [
+					{
+						"type": "abstract",
+						"label": "Round 1 Paper Enrollment",
+						"date": "2027-06-19T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": true
+					},
+					{
+						"type": "paper",
+						"label": "Round 1 Paper Submission",
+						"date": "2027-06-26T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": true
+					},
+					{
+						"type": "abstract",
+						"label": "Round 2 Paper Enrollment",
+						"date": "2027-08-21T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": true
+					},
+					{
+						"type": "paper",
+						"label": "Round 2 Paper Submission",
+						"date": "2027-08-28T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": true
+					}
+				],
+				"links": {
+					"previousEdition": "https://wacv.thecvf.com/Conferences/2027"
 				},
 				"info": {},
 				"notes": [
@@ -455,7 +513,7 @@ const CONFERENCES_DATA = {
 				"deadlines": [
 					{
 						"type": "paper",
-						"label": "ARR Submission Deadline",
+						"label": "ARR submission deadline",
 						"date": "2027-01-04T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -463,7 +521,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "event",
-						"label": "Reviewer Registration Deadline",
+						"label": "Reviewer registration deadline",
 						"date": "2027-01-06T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -471,7 +529,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "rebuttal",
-						"label": "Author Response Period",
+						"label": "Author response period",
 						"date": "2027-02-14T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -479,7 +537,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "event",
-						"label": "ARR Reviews & Meta-reviews Available",
+						"label": "ARR reviews & meta-reviews available",
 						"date": "2027-03-09T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -487,7 +545,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "event",
-						"label": "Commitment Deadline",
+						"label": "Commitment deadline",
 						"date": "2027-03-15T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -495,7 +553,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "notification",
-						"label": "Notification of Acceptance",
+						"label": "Notification of acceptance",
 						"date": "2027-05-07T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -503,7 +561,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "event",
-						"label": "Withdrawal Deadline",
+						"label": "Withdrawal deadline",
 						"date": "2027-05-21T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -511,24 +569,8 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "camera",
-						"label": "Camera-Ready Deadline",
+						"label": "Camera-ready deadline",
 						"date": "2027-05-21T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "tutorial",
-						"label": "Tutorials",
-						"date": "2027-08-17T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "workshop",
-						"label": "Workshops",
-						"date": "2027-08-18T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false
@@ -536,10 +578,11 @@ const CONFERENCES_DATA = {
 					{
 						"type": "conference",
 						"label": "Main Conference",
-						"date": "2027-08-20T23:59:00-12:00",
-						"endDate": null,
+						"date": "2027-08-17",
+						"endDate": "2027-08-22",
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					}
 				],
 				"links": {
@@ -1612,7 +1655,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "paper",
-						"label": "Regular & Special Session Paper Submission Deadline",
+						"label": "Paper Submission",
 						"date": "2027-03-31",
 						"endDate": null,
 						"status": "upcoming",
@@ -1658,10 +1701,11 @@ const CONFERENCES_DATA = {
 					{
 						"type": "event",
 						"label": "Reviews Made Available to Authors",
-						"date": "2027-06-25T23:59:00-12:00",
+						"date": "2027-06-25",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "rebuttal",
@@ -1702,6 +1746,15 @@ const CONFERENCES_DATA = {
 					{
 						"type": "event",
 						"label": "Journal Presentation Request Deadline",
+						"date": "2027-08-11",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "camera",
+						"label": "Camera-Ready Deadline",
 						"date": "2027-08-11",
 						"endDate": null,
 						"status": "upcoming",
@@ -2386,7 +2439,7 @@ const CONFERENCES_DATA = {
 				],
 				"links": {
 					"official": "https://2027.ijcai.org",
-					"submission": "https://2027.ijcai.org/ijcai-2027-submission-process/",
+					"submission": "https://chairingtool.com/conferences/ijcai27/main-track?role=author",
 					"template": "https://www.ijcai.org/authors_kit",
 					"authorGuide": "https://2027.ijcai.org/ijcai-2027-submission-process/",
 					"author": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
@@ -2394,25 +2447,27 @@ const CONFERENCES_DATA = {
 					"faq": "https://2027.ijcai.org/author-response-faq"
 				},
 				"info": {
-					"pageLimit": "7 pages + plus up to 2 additional pages with references (9 pages in total)",
+					"pageLimit": "9 pages + 7 pages for body plus up to 2 additional pages with references",
 					"reviewType": "Double-blind",
 					"submissionFormat": "PDF",
-					"satelliteEvent": "Hengqin, China, from August 15-17, 2027"
+					"satelliteEvent": "Hengqin, China, from August 15-17, 2027",
+					"secondaryLocation": "Hengqin, China",
+					"secondaryStartDate": "2027-08-15",
+					"secondaryEndDate": "2027-08-17"
 				},
 				"deskRejectReasons": [
 					"Overlength papers",
-					"Violation of IJCAI 2027 style",
+					"Violation of IJCAI style guidelines",
 					"Anonymity violation",
-					"Failed reciprocal review compliance",
-					"Ethical violations flagged and not resolved",
-					"Dual submissions",
-					"Conflict of interest policy breach",
-					"Papers not presented in person",
-					"Summary rejection",
-					"Placeholder abstracts used",
-					"Co-author missing registration or info",
-					"Failed to designate reciprocal reviewer",
-					"Reciprocal reviewer failed responsibilities"
+					"Summary rejection in Phase 1",
+					"Not sufficiently positive in Phase 1 review",
+					"Glaring violations of ethical principles",
+					"Dual submission / concurrent review",
+					"Breach of conflict of interest policy",
+					"Placeholder abstracts",
+					"Co-author failed to register and submit information",
+					"Failure to designate a reciprocal reviewer",
+					"Reciprocal reviewer failed to fulfill responsibilities"
 				],
 				"notes": []
 			},
@@ -2433,7 +2488,25 @@ const CONFERENCES_DATA = {
 				"deadlines": [
 					{
 						"type": "event",
-						"label": "Satellite Events Deadline",
+						"label": "Call for Challenges Deadline",
+						"date": "2026-11-03",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "event",
+						"label": "Call for Special Sessions Deadline",
+						"date": "2026-11-10",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "event",
+						"label": "Call for Satellite Events Deadline",
 						"date": "2027-01-08",
 						"endDate": null,
 						"status": "upcoming",
@@ -2451,7 +2524,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "tutorial",
-						"label": "Tutorial Proposal Deadline",
+						"label": "Call for Tutorials Deadline",
 						"date": "2027-02-05",
 						"endDate": null,
 						"status": "upcoming",
@@ -2478,7 +2551,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "event",
-						"label": "Show & Tell Deadline",
+						"label": "Call for Show & Tell Deadline",
 						"date": "2027-03-09",
 						"endDate": null,
 						"status": "upcoming",
@@ -2518,20 +2591,20 @@ const CONFERENCES_DATA = {
 					"submission": "https://interspeech2027.org/for_authors/submit-a-paper/",
 					"template": "https://www.overleaf.com/latex/templates/interspeech-paper-kit/svqkgcpdbxfg",
 					"authorGuide": "https://interspeech2027.org/for_authors/prepare-a-submission/",
-					"author": "https://interspeech2027.org/calls/call_for_papers/",
-					"dates": "https://interspeech2027.org/calls/call_for_papers/"
+					"author": "https://interspeech2027.org/calls/call_for_papers/"
 				},
 				"info": {
-					"pageLimit": "6 pages + 6 pages for regular papers, 10 pages for long papers",
+					"pageLimit": "6 pages + Long papers up to 10 pages, regular papers up to 6 pages",
 					"reviewType": "Double-blind",
 					"submissionFormat": "PDF"
 				},
 				"deskRejectReasons": [
-					"Failure to use the LaTeX template",
-					"Exceeding two paper submissions as first author",
-					"Papers entirely developed or written by AI",
-					"Papers citing non-existing references",
-					"Missing mandatory Generative AI Use Disclosure section"
+					"Failure to use LaTeX template",
+					"Exceeding first author submission limit (max 2 papers)",
+					"AI-generated development or writing",
+					"Citing non-existing references",
+					"Missing 'Generative AI Use Disclosure' section",
+					"Long papers submitted to Special Sessions"
 				],
 				"notes": []
 			},
@@ -2603,7 +2676,7 @@ const CONFERENCES_DATA = {
 					{
 						"type": "abstract",
 						"label": "Abstract Submission",
-						"date": "2026-07-19T23:59:00-12:00",
+						"date": "2027-01-18T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false
@@ -2611,7 +2684,7 @@ const CONFERENCES_DATA = {
 					{
 						"type": "paper",
 						"label": "Paper Submission",
-						"date": "2026-07-26T23:59:00-12:00",
+						"date": "2027-01-25T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false
@@ -2619,7 +2692,15 @@ const CONFERENCES_DATA = {
 					{
 						"type": "rebuttal",
 						"label": "Author Rebuttal Period",
-						"date": "2026-09-29T23:59:00-12:00",
+						"date": "2027-03-22T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "rebuttal",
+						"label": "Author Rebuttal Period End",
+						"date": "2027-04-04T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false
@@ -2627,7 +2708,15 @@ const CONFERENCES_DATA = {
 					{
 						"type": "notification",
 						"label": "Author Notification",
-						"date": "2026-11-14T23:59:00-12:00",
+						"date": "2027-05-03T23:59:00-12:00",
+						"endDate": null,
+						"status": "upcoming",
+						"estimated": false
+					},
+					{
+						"type": "camera",
+						"label": "Camera-Ready Deadline",
+						"date": "2027-05-17T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false
@@ -2644,40 +2733,54 @@ const CONFERENCES_DATA = {
 				],
 				"links": {
 					"official": "https://kdd2027.kdd.org",
-					"submission": "https://openreview.net/group?id=KDD.org/2027/Research_Track_Cycle_1",
-					"template": "https://www.acm.org/publications/proceedings-template",
-					"authorGuide": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
-					"reviewerGuide": "https://www.acm.org/special-interest-groups/volunteer-resources/acm-conflict-of-interest-policy",
+					"submission": "https://openreview.net/group?id=KDD.org/2027/AI4Sciences_Track_Cycle_2",
+					"template": "https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-sig-proceedings-template/bmvfhcdnxfty",
+					"authorGuide": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers",
 					"author": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-					"faq": "https://kdd2027.kdd.org/frequently-asked-questions/",
-					"dates": "https://kdd2027.kdd.org/research-track-call-for-papers/"
+					"faq": "https://kdd2027.kdd.org/frequently-asked-questions/"
 				},
 				"info": {
-					"pageLimit": "8 pages + 2-page extended abstracts also accepted",
-					"reviewType": "Single-blind",
+					"pageLimit": "8 pages + 8-page full papers",
+					"reviewType": "Double-blind",
 					"submissionFormat": "PDF",
-					"fullPapersPublication": "published by ACM and accessible via the ACM Digital Library",
-					"extendedAbstractsPublication": "only presented at the conference but not included in the conference proceedings",
-					"requiredSections": "Limitations and Ethical Considerations, Generative AI Usage",
-					"maxAuthorshipSubmissionsPerCycle": 7
+					"submissionLimit": "limited to 1 submission per cycle if submitting to PS/ICLR or other top-tier conferences; maximum 5 papers submitted with the same person listed as an author"
 				},
 				"deskRejectReasons": [
 					"Incomplete OpenReview profile",
-					"Placeholder abstracts",
-					"Large title/abstract changes",
-					"More than 4 submissions per author",
-					"Missing author info in PDF",
-					"Formatting violations",
-					"Ethical guidelines not followed",
-					"Content page limit exceeded",
-					"Exceeds 7 submissions per author",
 					"Placeholder or dummy abstracts",
-					"Large changes to title/abstract",
-					"Authorship changes after abstract deadline",
-					"Formatting requirements violation",
-					"Resubmission summary page limit exceeded",
-					"Guidelines not followed",
-					"Submission not viewable or printable"
+					"Page limit exceeded",
+					"Large changes to title and abstract",
+					"More than four submissions per author",
+					"Missing author information in PDF",
+					"Violation of formatting requirements",
+					"Failure to provide a qualified reviewer",
+					"Failure to carry out reviewing duty",
+					"Non-compliance with guidelines",
+					"Exceeding maximum authorship limit (4 papers)",
+					"Author changes after submission deadline",
+					"Missing Limitations and Ethical Considerations section",
+					"Missing Generative AI Usage section",
+					"Not following guidelines or printing improperly",
+					"Do not follow guidelines",
+					"Do not view or print properly",
+					"Falsification",
+					"Dual submission",
+					"Collusion",
+					"Pressuring program committee members",
+					"Exceeding maximum authorship limits per cycle",
+					"Submission after the strict deadline",
+					"More than 5 papers with same author",
+					"Concurrent submission of non-original work",
+					"Improper resubmission after cycle 1 rejection or withdrawal",
+					"Failure to carry out reviewing duty properly",
+					"Submissions not following guidelines or failing to print properly",
+					"CFP violations",
+					"Placeholder or dummy abstracts used",
+					"Exceeding 7 submissions per author limit",
+					"Violation of double-blind anonymity requirements",
+					"Formatting and template violations",
+					"Concurrent submission violations",
+					"Exceeding page limit"
 				],
 				"notes": []
 			},
@@ -3080,494 +3183,6 @@ const CONFERENCES_DATA = {
 					"Anonymity violation in code submission",
 					"Supplementary material violation (improved method, updated PDF)",
 					"Plagiarism or academic dishonesty"
-				],
-				"notes": []
-			},
-			{
-				"id": "neurips-2026",
-				"name": "NeurIPS",
-				"fullName": "Neural Information Processing Systems",
-				"year": 2026,
-				"category": "ml",
-				"website": "https://neurips.cc/Conferences/2026",
-				"brandColor": "#8B0000",
-				"location": {
-					"city": "Sydney",
-					"country": "Australia",
-					"flag": "🇦🇺",
-					"venue": null
-				},
-				"deadlines": [
-					{
-						"type": "workshop",
-						"label": "Workshop Application Open",
-						"date": "2026-04-20T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "abstract",
-						"label": "Abstract Submission",
-						"date": "2026-05-04T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "abstract",
-						"label": "Position Papers: Abstract Submission",
-						"date": "2026-05-04T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "paper",
-						"label": "Paper Submission",
-						"date": "2026-05-06T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "paper",
-						"label": "Position Papers: Paper Submission",
-						"date": "2026-05-06T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "paper",
-						"label": "Competition Submission",
-						"date": "2026-05-15T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "workshop",
-						"label": "Workshop Application",
-						"date": "2026-06-06T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Competition Acceptance Notification",
-						"date": "2026-06-15T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "paper",
-						"label": "Affinity Event Submission",
-						"date": "2026-06-28T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "tutorial",
-						"label": "Tutorial Submission",
-						"date": "2026-07-04T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Workshop Acceptance Notification",
-						"date": "2026-07-11T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "rebuttal",
-						"label": "Author: Reviews Released",
-						"date": "2026-07-22T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "rebuttal",
-						"label": "Evaluations & Datasets: Author Reviews Released",
-						"date": "2026-07-22T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Author + Reviewer + AC: Discussion Starts",
-						"date": "2026-07-27T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Evaluations & Datasets: Author + Reviewer + AC Discussion Starts",
-						"date": "2026-07-27T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "paper",
-						"label": "Position Papers: Author + Reviewer + AC Discussion Starts",
-						"date": "2026-07-27T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Author + Reviewer + AC: Discussion Ends",
-						"date": "2026-08-03T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Reviewer + AC: Discussion Starts",
-						"date": "2026-08-03T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Evaluations & Datasets: Author + Reviewer + AC Discussion Ends",
-						"date": "2026-08-03T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Evaluations & Datasets: Reviewer + AC Discussion Starts",
-						"date": "2026-08-03T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Tutorial Decision Notification",
-						"date": "2026-08-07T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Expo Calls Open",
-						"date": "2026-08-10T13:00:00+00:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Reviewer + AC: Discussion Ends",
-						"date": "2026-08-10T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Evaluations & Datasets: Reviewer + AC Discussion Ends",
-						"date": "2026-08-10T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "workshop",
-						"label": "Workshop Contributions Suggested Submission",
-						"date": "2026-08-29T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Career Site Open",
-						"date": "2026-09-01T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Registration Open",
-						"date": "2026-09-03T13:00:00+00:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Educational Resources Call Deadline",
-						"date": "2026-09-04T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Social Application",
-						"date": "2026-09-05T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Author Notification",
-						"date": "2026-09-24T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Evaluations & Datasets: Author Notification",
-						"date": "2026-09-24T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Position Papers: Author Notification",
-						"date": "2026-09-24T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Educational Resources Call Notification",
-						"date": "2026-09-28T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Workshop Mandatory Accept/Reject Notification Date",
-						"date": "2026-09-29T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Workshop Mandatory Notification",
-						"date": "2026-09-29T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "paper",
-						"label": "Paper Presentation Site Preference Form Deadline",
-						"date": "2026-09-30T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Accepted Papers Import",
-						"date": "2026-10-04T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Paper Location Assignment Notification",
-						"date": "2026-10-07T04:00:00+11:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Expo Calls Deadline",
-						"date": "2026-10-07T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Social Acceptance Notification",
-						"date": "2026-10-10T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "notification",
-						"label": "Expo Calls Notification",
-						"date": "2026-10-14T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Early Registration Deadline",
-						"date": "2026-10-30T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Competitions Results Due",
-						"date": "2026-10-31T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Sponsor Insurance Certificate Deadline",
-						"date": "2026-11-01T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Sponsor Application Close",
-						"date": "2026-11-03T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Registration Refund Deadline",
-						"date": "2026-11-04T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Child Care Registration",
-						"date": "2026-11-07T01:00:00+00:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Sponsor Payment Deadline",
-						"date": "2026-11-07T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Complimentary Registrations Assignment",
-						"date": "2026-12-02T12:00:00+11:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Final Schedules Due",
-						"date": "2026-12-02T12:00:00+11:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "conference",
-						"label": "Main Conference",
-						"date": "2026-12-06",
-						"endDate": "2026-12-13",
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
-						"label": "Career Site Applications End",
-						"date": "2026-12-08T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
-						"type": "event",
-						"label": "Career Site Close",
-						"date": "2027-01-12T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					}
-				],
-				"links": {
-					"official": "https://neurips.cc/Conferences/2026",
-					"submission": "https://openreview.net/group?id=NeurIPS.cc/2026/Conference",
-					"template": "https://media.neurips.cc/Conferences/NeurIPS2026/Formatting_Instructions_For_NeurIPS_2026.zip",
-					"authorGuide": "https://neurips.cc/Conferences/2026/MainTrackHandbook",
-					"reviewerGuide": "https://neurips.cc/Conferences/2026/ReviewerGuidelines",
-					"author": "https://neurips.cc/Conferences/2026/CallForPapers",
-					"dates": "https://neurips.cc/Conferences/2026/Dates",
-					"registration": "https://neurips.cc/Register/view-registration",
-					"faq": "https://neurips.cc/FAQ"
-				},
-				"info": {
-					"conferenceFormat": "Multi-site conference with locations in Sydney, Atlanta, and Paris.",
-					"conferenceScope": "interdisciplinary conference that brings together researchers in deep learning, generative AI, core machine learning, neuroscience, statistics, optimization, computer vision, natural language processing, life sciences, natural sciences, social sciences, and other adjacent fields.",
-					"topics": [
-						"Computer vision",
-						"Language and multimodal language models",
-						"Robotics, embodied systems, and engineering",
-						"AI/ML for physical sciences",
-						"AI/ML for health and biotechnology",
-						"AI/ML for sustainability",
-						"AI/ML for social sciences",
-						"AI/ML for creatives",
-						"Neuroscience and cognitive science",
-						"Socio-technical aspects of AI",
-						"Human interaction in AI systems",
-						"Decision-making, reinforcement learning, and control",
-						"Generalization and multi-task learning",
-						"Optimization",
-						"Probabilistic methods",
-						"AI and network science",
-						"Data-centric aspects of AI",
-						"SysML Infrastructure",
-						"Theory",
-						"Deep learning",
-						"General machine learning: core contributions in supervised and unsupervised methods"
-					],
-					"submissionNotes": "Machine learning is a rapidly evolving field, and so we welcome interdisciplinary submissions that do not fit neatly into existing categories. We also encourage in-depth analysis of existing methods that provide new insights in terms of their limitations or behavior beyond the scope of the original work.",
-					"trackSubmissionPolicy": "Note that the different tracks (main, evaluations and datasets, position papers) have different calls for papers, different submission portals, and possibly different timelines. Please note that there will be no possibility to switch tracks or types and that papers cannot be submitted to multiple tracks or types simultaneously. Irrelevant or duplicate papers risk desk rejection from all tracks. It is the authors’ responsibility to carefully read the relevant CfPs and identify the track under which they would like their paper evaluated.",
-					"mainTrackHandbookContent": "including our policies regarding reciprocal reviewing, dual submissions and LLMs."
-				},
-				"deskRejectReasons": [
-					"Irrelevant papers",
-					"Duplicate papers"
 				],
 				"notes": []
 			}
