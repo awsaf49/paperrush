@@ -2,11 +2,11 @@
  * Conference Data
  * This file contains all conference information.
  * Auto-updated from official conference sources
- * Last updated: 2026-12-15T01:56:52Z
+ * Last updated: 2026-12-21T15:33:44Z
  */
 
 const CONFERENCES_DATA = {
-	"lastUpdated": "2026-12-15T01:56:52Z",
+	"lastUpdated": "2026-12-21T15:33:44Z",
 	"conferences": [
 			{
 				"id": "iccv-2029",
@@ -514,66 +514,74 @@ const CONFERENCES_DATA = {
 					{
 						"type": "paper",
 						"label": "ARR submission deadline",
-						"date": "2027-01-04T23:59:00-12:00",
+						"date": "2027-01-04",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "event",
 						"label": "Reviewer registration deadline",
-						"date": "2027-01-06T23:59:00-12:00",
+						"date": "2027-01-06",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "rebuttal",
 						"label": "Author response period",
-						"date": "2027-02-14T23:59:00-12:00",
+						"date": "2027-02-14",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "event",
 						"label": "ARR reviews & meta-reviews available",
-						"date": "2027-03-09T23:59:00-12:00",
+						"date": "2027-03-09",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "event",
 						"label": "Commitment deadline",
-						"date": "2027-03-15T23:59:00-12:00",
+						"date": "2027-03-15",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "notification",
 						"label": "Notification of acceptance",
-						"date": "2027-05-07T23:59:00-12:00",
+						"date": "2027-05-07",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "event",
 						"label": "Withdrawal deadline",
-						"date": "2027-05-21T23:59:00-12:00",
+						"date": "2027-05-21",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "camera",
 						"label": "Camera-ready deadline",
-						"date": "2027-05-21T23:59:00-12:00",
+						"date": "2027-05-21",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false
+						"estimated": false,
+						"timeUnknown": true
 					},
 					{
 						"type": "conference",
@@ -1655,7 +1663,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "paper",
-						"label": "Paper Submission",
+						"label": "Regular & Special Session Paper Submission Deadline",
 						"date": "2027-03-31",
 						"endDate": null,
 						"status": "upcoming",
@@ -1886,7 +1894,7 @@ const CONFERENCES_DATA = {
 					"registration": "https://2027.ieeespsummit.org/registration-rates-and-options/"
 				},
 				"info": {
-					"pageLimit": "5 pages + Up to five (5) pages for technical content and one (1) optional sixth page containing only references. Open Journal of Signal Processing option allows up to eight (8) pages plus one page for references.",
+					"pageLimit": "5 pages + Up to five (5) pages for technical content and one (1) optional sixth page containing only references. Open Journal of Signal Processing papers up to eight pages + one page for references.",
 					"reviewType": "Double-anonymous",
 					"submissionFormat": "PDF"
 				},
@@ -2443,31 +2451,25 @@ const CONFERENCES_DATA = {
 					"template": "https://www.ijcai.org/authors_kit",
 					"authorGuide": "https://2027.ijcai.org/ijcai-2027-submission-process/",
 					"author": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
-					"dates": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
 					"faq": "https://2027.ijcai.org/author-response-faq"
 				},
 				"info": {
-					"pageLimit": "9 pages + 7 pages for body plus up to 2 additional pages with references",
+					"pageLimit": "9 pages + 7 pages for the body, plus up to 2 additional pages with references",
 					"reviewType": "Double-blind",
-					"submissionFormat": "PDF",
-					"satelliteEvent": "Hengqin, China, from August 15-17, 2027",
-					"secondaryLocation": "Hengqin, China",
-					"secondaryStartDate": "2027-08-15",
-					"secondaryEndDate": "2027-08-17"
+					"submissionFormat": "PDF"
 				},
 				"deskRejectReasons": [
-					"Overlength papers",
-					"Violation of IJCAI style guidelines",
-					"Anonymity violation",
-					"Summary rejection in Phase 1",
-					"Not sufficiently positive in Phase 1 review",
-					"Glaring violations of ethical principles",
-					"Dual submission / concurrent review",
-					"Breach of conflict of interest policy",
 					"Placeholder abstracts",
-					"Co-author failed to register and submit information",
-					"Failure to designate a reciprocal reviewer",
-					"Reciprocal reviewer failed to fulfill responsibilities"
+					"Co-author fails to register and submit information",
+					"Failure to comply with reciprocal reviewing requirement",
+					"Reciprocal reviewer does not fulfil reviewing responsibilities",
+					"Overlength papers exceeding page limits",
+					"Violation of IJCAI style guidelines",
+					"Violations of anonymity",
+					"Summary rejection from phase 1 reviews",
+					"Glaring ethical principle violations",
+					"Conflict of interest policy breach",
+					"Dual submission violation"
 				],
 				"notes": []
 			},
@@ -2488,44 +2490,8 @@ const CONFERENCES_DATA = {
 				"deadlines": [
 					{
 						"type": "event",
-						"label": "Call for Challenges Deadline",
-						"date": "2026-11-03",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
-						"label": "Call for Special Sessions Deadline",
-						"date": "2026-11-10",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
-						"label": "Call for Satellite Events Deadline",
-						"date": "2027-01-08",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
 						"label": "Submission opens",
 						"date": "2027-01-19",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "tutorial",
-						"label": "Call for Tutorials Deadline",
-						"date": "2027-02-05",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false,
@@ -2544,15 +2510,6 @@ const CONFERENCES_DATA = {
 						"type": "event",
 						"label": "Paper update",
 						"date": "2027-02-16",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
-					},
-					{
-						"type": "event",
-						"label": "Call for Show & Tell Deadline",
-						"date": "2027-03-09",
 						"endDate": null,
 						"status": "upcoming",
 						"estimated": false,
@@ -2589,22 +2546,20 @@ const CONFERENCES_DATA = {
 				"links": {
 					"official": "https://interspeech2027.org",
 					"submission": "https://interspeech2027.org/for_authors/submit-a-paper/",
-					"template": "https://www.overleaf.com/latex/templates/interspeech-paper-kit/svqkgcpdbxfg",
-					"authorGuide": "https://interspeech2027.org/for_authors/prepare-a-submission/",
-					"author": "https://interspeech2027.org/calls/call_for_papers/"
+					"authorGuide": "https://interspeech2027.org/for_authors/guidelines/",
+					"author": "https://interspeech2027.org/calls/call_for_papers/",
+					"dates": "https://interspeech2027.org/calls/call_for_papers/"
 				},
 				"info": {
-					"pageLimit": "6 pages + Long papers up to 10 pages, regular papers up to 6 pages",
 					"reviewType": "Double-blind",
 					"submissionFormat": "PDF"
 				},
 				"deskRejectReasons": [
-					"Failure to use LaTeX template",
-					"Exceeding first author submission limit (max 2 papers)",
-					"AI-generated development or writing",
-					"Citing non-existing references",
-					"Missing 'Generative AI Use Disclosure' section",
-					"Long papers submitted to Special Sessions"
+					"First-author limit exceeded (max two papers)",
+					"Simultaneously submitted elsewhere",
+					"Submitting same work as Long and Regular paper",
+					"Co-author failed to fulfill reviewing requirement",
+					"No-show without substantiated reasons"
 				],
 				"notes": []
 			},
@@ -2698,16 +2653,8 @@ const CONFERENCES_DATA = {
 						"estimated": false
 					},
 					{
-						"type": "rebuttal",
-						"label": "Author Rebuttal Period End",
-						"date": "2027-04-04T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": false
-					},
-					{
 						"type": "notification",
-						"label": "Author Notification",
+						"label": "Notification",
 						"date": "2027-05-03T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -2733,54 +2680,51 @@ const CONFERENCES_DATA = {
 				],
 				"links": {
 					"official": "https://kdd2027.kdd.org",
-					"submission": "https://openreview.net/group?id=KDD.org/2027/AI4Sciences_Track_Cycle_2",
+					"submission": "https://openreview.net/group?id=KDD.org/2027/Research_Track_Cycle_2",
 					"template": "https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-sig-proceedings-template/bmvfhcdnxfty",
-					"authorGuide": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers",
+					"authorGuide": "https://kdd2027.kdd.org/research-track-call-for-papers/",
 					"author": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+					"dates": "https://kdd2027.kdd.org/research-track-call-for-papers/",
 					"faq": "https://kdd2027.kdd.org/frequently-asked-questions/"
 				},
 				"info": {
-					"pageLimit": "8 pages + 8-page full papers",
+					"pageLimit": "8 pages + unlimited references and optional Appendix",
 					"reviewType": "Double-blind",
 					"submissionFormat": "PDF",
-					"submissionLimit": "limited to 1 submission per cycle if submitting to PS/ICLR or other top-tier conferences; maximum 5 papers submitted with the same person listed as an author"
+					"maximumAuthorship": "Four submissions per author per cycle"
 				},
 				"deskRejectReasons": [
 					"Incomplete OpenReview profile",
 					"Placeholder or dummy abstracts",
-					"Page limit exceeded",
-					"Large changes to title and abstract",
-					"More than four submissions per author",
-					"Missing author information in PDF",
-					"Violation of formatting requirements",
+					"Exceeding maximum authorship limit per cycle",
+					"More than 5 submissions per author",
+					"Formatting requirements violation",
+					"Exceeding 8 content pages",
+					"Concurrent submissions violation",
 					"Failure to provide a qualified reviewer",
-					"Failure to carry out reviewing duty",
-					"Non-compliance with guidelines",
-					"Exceeding maximum authorship limit (4 papers)",
-					"Author changes after submission deadline",
-					"Missing Limitations and Ethical Considerations section",
-					"Missing Generative AI Usage section",
-					"Not following guidelines or printing improperly",
-					"Do not follow guidelines",
-					"Do not view or print properly",
+					"CFP violations",
+					"Large changes to title and abstract",
+					"Exceeding maximum 7 submissions per author",
+					"Anonymity violations",
+					"Violating formatting requirements",
+					"Concurrent submissions or previously published work",
+					"Exceeding one-page summary limit for resubmissions",
+					"Submissions not following guidelines or failing to print properly",
+					"Ethical standards transgression",
 					"Falsification",
 					"Dual submission",
 					"Collusion",
 					"Pressuring program committee members",
-					"Exceeding maximum authorship limits per cycle",
-					"Submission after the strict deadline",
-					"More than 5 papers with same author",
-					"Concurrent submission of non-original work",
-					"Improper resubmission after cycle 1 rejection or withdrawal",
-					"Failure to carry out reviewing duty properly",
-					"Submissions not following guidelines or failing to print properly",
-					"CFP violations",
-					"Placeholder or dummy abstracts used",
-					"Exceeding 7 submissions per author limit",
-					"Violation of double-blind anonymity requirements",
-					"Formatting and template violations",
-					"Concurrent submission violations",
-					"Exceeding page limit"
+					"No extensions allowed",
+					"More than four papers submitted per author",
+					"Missing author information in PDF",
+					"Missing mandatory author profile fields",
+					"Exceeding maximum authorship limit of four",
+					"Missing author information in the PDF",
+					"Violation of formatting requirements",
+					"Resubmission within 12 months to the same track",
+					"Do not follow guidelines",
+					"Do not view or print properly"
 				],
 				"notes": []
 			},
