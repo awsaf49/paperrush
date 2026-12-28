@@ -2,11 +2,11 @@
  * Conference Data
  * This file contains all conference information.
  * Auto-updated from official conference sources
- * Last updated: 2026-12-21T15:33:44Z
+ * Last updated: 2026-12-28T16:49:03Z
  */
 
 const CONFERENCES_DATA = {
-	"lastUpdated": "2026-12-21T15:33:44Z",
+	"lastUpdated": "2026-12-28T16:49:03Z",
 	"conferences": [
 			{
 				"id": "iccv-2029",
@@ -72,6 +72,29 @@ const CONFERENCES_DATA = {
 				],
 				"isEstimated": true,
 				"datesTBD": false
+			},
+			{
+				"id": "bmvc-2028",
+				"name": "BMVC",
+				"fullName": "British Machine Vision Conference",
+				"year": 2028,
+				"category": "cv",
+				"website": "",
+				"brandColor": "#1D4ED8",
+				"location": {
+					"city": "TBD",
+					"country": "TBD",
+					"flag": "🌍",
+					"venue": null
+				},
+				"deadlines": [],
+				"links": {
+					"previousEdition": "https://bmvc2027.bmva.org"
+				},
+				"info": {},
+				"notes": [],
+				"isEstimated": true,
+				"datesTBD": true
 			},
 			{
 				"id": "eacl-2028",
@@ -514,74 +537,66 @@ const CONFERENCES_DATA = {
 					{
 						"type": "paper",
 						"label": "ARR submission deadline",
-						"date": "2027-01-04",
+						"date": "2027-01-04T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "event",
 						"label": "Reviewer registration deadline",
-						"date": "2027-01-06",
+						"date": "2027-01-06T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "rebuttal",
 						"label": "Author response period",
-						"date": "2027-02-14",
+						"date": "2027-02-14T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "event",
 						"label": "ARR reviews & meta-reviews available",
-						"date": "2027-03-09",
+						"date": "2027-03-09T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "event",
 						"label": "Commitment deadline",
-						"date": "2027-03-15",
+						"date": "2027-03-15T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "notification",
 						"label": "Notification of acceptance",
-						"date": "2027-05-07",
+						"date": "2027-05-07T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "event",
 						"label": "Withdrawal deadline",
-						"date": "2027-05-21",
+						"date": "2027-05-21T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "camera",
-						"label": "Camera-ready deadline",
-						"date": "2027-05-21",
+						"label": "Camera-Ready Deadline",
+						"date": "2027-05-21T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": false,
-						"timeUnknown": true
+						"estimated": false
 					},
 					{
 						"type": "conference",
@@ -1080,48 +1095,6 @@ const CONFERENCES_DATA = {
 				"notes": []
 			},
 			{
-				"id": "bmvc-2027",
-				"name": "BMVC",
-				"fullName": "British Machine Vision Conference",
-				"year": 2027,
-				"category": "cv",
-				"website": "",
-				"brandColor": "#1D4ED8",
-				"location": {
-					"city": "TBD",
-					"country": "TBD",
-					"flag": "🌍",
-					"venue": null
-				},
-				"deadlines": [
-					{
-						"type": "abstract",
-						"label": "Abstract Submission",
-						"date": "2027-05-22T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": true
-					},
-					{
-						"type": "paper",
-						"label": "Paper Submission",
-						"date": "2027-05-29T23:59:00-12:00",
-						"endDate": null,
-						"status": "upcoming",
-						"estimated": true
-					}
-				],
-				"links": {
-					"previousEdition": "https://bmvc2026.bmva.org"
-				},
-				"info": {},
-				"notes": [
-					"Approximate dates inferred from the 2026 submission cycle."
-				],
-				"isEstimated": true,
-				"datesTBD": false
-			},
-			{
 				"id": "coling-2027",
 				"name": "COLING",
 				"fullName": "International Conference on Computational Linguistics",
@@ -1420,7 +1393,7 @@ const CONFERENCES_DATA = {
 				"fullName": "Empirical Methods in Natural Language Processing",
 				"year": 2027,
 				"category": "nlp",
-				"website": "",
+				"website": "https://2027.emnlp.org",
 				"brandColor": "#006400",
 				"location": {
 					"city": "TBD",
@@ -1431,22 +1404,31 @@ const CONFERENCES_DATA = {
 				"deadlines": [
 					{
 						"type": "paper",
-						"label": "Paper Submission",
-						"date": "2027-05-25T23:59:00-12:00",
+						"label": "ARR submission deadline (long & short papers)",
+						"date": "2027-04-05",
 						"endDate": null,
 						"status": "upcoming",
-						"estimated": true
+						"estimated": false,
+						"timeUnknown": true
+					},
+					{
+						"type": "conference",
+						"label": "Main Conference",
+						"date": "2027-11-02",
+						"endDate": "2027-11-07",
+						"status": "upcoming",
+						"estimated": false,
+						"timeUnknown": true
 					}
 				],
 				"links": {
-					"previousEdition": "https://2026.emnlp.org"
+					"official": "https://2027.emnlp.org",
+					"author": "https://2027.emnlp.org/calls/main_conference_papers/",
+					"registration": "https://2027.emnlp.org/registration",
+					"faq": "https://2027.emnlp.org/faq"
 				},
 				"info": {},
-				"notes": [
-					"Approximate dates inferred from the 2026 submission cycle."
-				],
-				"isEstimated": true,
-				"datesTBD": false
+				"notes": []
 			},
 			{
 				"id": "icassp-2027",
@@ -1889,12 +1871,13 @@ const CONFERENCES_DATA = {
 				],
 				"links": {
 					"official": "https://2027.ieeeicip.org",
+					"submission": "https://icip2027.exordo.com/",
 					"author": "https://2027.ieeeicip.org/call-for-papers/",
 					"dates": "https://2027.ieeeicip.org/important-dates/",
 					"registration": "https://2027.ieeespsummit.org/registration-rates-and-options/"
 				},
 				"info": {
-					"pageLimit": "5 pages + Up to five (5) pages for technical content and one (1) optional sixth page containing only references. Open Journal of Signal Processing papers up to eight pages + one page for references.",
+					"pageLimit": "5 pages + Up to five (5) pages for technical content and one (1) optional sixth page containing only references",
 					"reviewType": "Double-anonymous",
 					"submissionFormat": "PDF"
 				},
@@ -2429,7 +2412,7 @@ const CONFERENCES_DATA = {
 					},
 					{
 						"type": "camera",
-						"label": "Camera-Ready Deadline",
+						"label": "Camera-Ready Copy",
 						"date": "2027-05-07T23:59:00-12:00",
 						"endDate": null,
 						"status": "upcoming",
@@ -2454,22 +2437,23 @@ const CONFERENCES_DATA = {
 					"faq": "https://2027.ijcai.org/author-response-faq"
 				},
 				"info": {
-					"pageLimit": "9 pages + 7 pages for the body, plus up to 2 additional pages with references",
+					"pageLimit": "9 pages + 7 pages for body plus up to 2 additional pages for references",
 					"reviewType": "Double-blind",
 					"submissionFormat": "PDF"
 				},
 				"deskRejectReasons": [
+					"Page limit exceeded",
+					"Violation of IJCAI style",
+					"Anonymity violation",
+					"Failure to comply with reciprocal reviewing requirement",
+					"Summary reject in Phase 1 review",
+					"Summary rejection in Phase 1",
+					"Glaring ethical violations",
+					"Conflict of interest policy breach",
+					"Dual submission violation",
 					"Placeholder abstracts",
 					"Co-author fails to register and submit information",
-					"Failure to comply with reciprocal reviewing requirement",
-					"Reciprocal reviewer does not fulfil reviewing responsibilities",
-					"Overlength papers exceeding page limits",
-					"Violation of IJCAI style guidelines",
-					"Violations of anonymity",
-					"Summary rejection from phase 1 reviews",
-					"Glaring ethical principle violations",
-					"Conflict of interest policy breach",
-					"Dual submission violation"
+					"Reciprocal reviewer failure or non-compliance"
 				],
 				"notes": []
 			},
@@ -2546,20 +2530,22 @@ const CONFERENCES_DATA = {
 				"links": {
 					"official": "https://interspeech2027.org",
 					"submission": "https://interspeech2027.org/for_authors/submit-a-paper/",
-					"authorGuide": "https://interspeech2027.org/for_authors/guidelines/",
-					"author": "https://interspeech2027.org/calls/call_for_papers/",
-					"dates": "https://interspeech2027.org/calls/call_for_papers/"
+					"template": "https://www.overleaf.com/latex/templates/interspeech-paper-kit/svqkgcpdbxfg",
+					"authorGuide": "https://interspeech2027.org/for_authors/prepare-a-submission/",
+					"reviewerGuide": "https://isca-speech.org/Reviewing",
+					"author": "https://interspeech2027.org/calls/call_for_papers/"
 				},
 				"info": {
+					"pageLimit": "6 pages + Regular papers max 6 pages, long papers max 10 pages",
 					"reviewType": "Double-blind",
 					"submissionFormat": "PDF"
 				},
 				"deskRejectReasons": [
-					"First-author limit exceeded (max two papers)",
-					"Simultaneously submitted elsewhere",
-					"Submitting same work as Long and Regular paper",
-					"Co-author failed to fulfill reviewing requirement",
-					"No-show without substantiated reasons"
+					"Failure to use LaTeX template",
+					"Exceeding first-author paper limit (max 2)",
+					"Entirely developed or written by AI",
+					"Citing non-existing references",
+					"Missing mandatory Generative AI Use Disclosure section"
 				],
 				"notes": []
 			},
@@ -2684,47 +2670,51 @@ const CONFERENCES_DATA = {
 					"template": "https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-sig-proceedings-template/bmvfhcdnxfty",
 					"authorGuide": "https://kdd2027.kdd.org/research-track-call-for-papers/",
 					"author": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-					"dates": "https://kdd2027.kdd.org/research-track-call-for-papers/",
 					"faq": "https://kdd2027.kdd.org/frequently-asked-questions/"
 				},
 				"info": {
-					"pageLimit": "8 pages + unlimited references and optional Appendix",
+					"pageLimit": "8 pages + followed by references and an optional Appendix with no page limits",
 					"reviewType": "Double-blind",
-					"submissionFormat": "PDF",
-					"maximumAuthorship": "Four submissions per author per cycle"
+					"submissionFormat": "PDF"
 				},
 				"deskRejectReasons": [
 					"Incomplete OpenReview profile",
+					"Exceeding 5 submissions per author limit",
 					"Placeholder or dummy abstracts",
-					"Exceeding maximum authorship limit per cycle",
-					"More than 5 submissions per author",
-					"Formatting requirements violation",
+					"Submissions after the first 5 by submission id",
+					"Submitting more than 5 papers per author",
+					"Violating formatting or ACM template requirements",
 					"Exceeding 8 content pages",
-					"Concurrent submissions violation",
+					"Concurrent submission to other peer-reviewed venues",
 					"Failure to provide a qualified reviewer",
+					"Improper execution of reviewing duties",
 					"CFP violations",
-					"Large changes to title and abstract",
-					"Exceeding maximum 7 submissions per author",
-					"Anonymity violations",
-					"Violating formatting requirements",
-					"Concurrent submissions or previously published work",
-					"Exceeding one-page summary limit for resubmissions",
-					"Submissions not following guidelines or failing to print properly",
-					"Ethical standards transgression",
+					"Placeholder or dummy abstracts used",
+					"Exceeded maximum authorship limit of 7",
+					"Formatting requirements violated",
+					"Exceeded 8 content pages",
+					"Concurrent submission violations",
+					"Resubmission guidelines violated",
+					"Summary of changes page limit exceeded",
 					"Falsification",
 					"Dual submission",
 					"Collusion",
 					"Pressuring program committee members",
-					"No extensions allowed",
-					"More than four papers submitted per author",
+					"Large changes to title and abstract",
+					"No placeholder abstracts allowed",
+					"Max 4 submissions per author",
+					"Author changes after abstract deadline",
 					"Missing author information in PDF",
-					"Missing mandatory author profile fields",
-					"Exceeding maximum authorship limit of four",
+					"Formatting and page limit violations",
+					"Concurrent or duplicate submissions",
+					"Anonymity violation",
+					"Plagiarism, misrepresentation, and falsification",
+					"Submissions exceeding maximum submission count per author",
 					"Missing author information in the PDF",
 					"Violation of formatting requirements",
-					"Resubmission within 12 months to the same track",
 					"Do not follow guidelines",
-					"Do not view or print properly"
+					"Do not view or print properly",
+					"Pressuring program committee member"
 				],
 				"notes": []
 			},

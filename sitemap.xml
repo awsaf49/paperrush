@@ -56,17 +56,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://awsaf49.github.io/paperrush/conferences/neurips-2027/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://awsaf49.github.io/paperrush/conferences/bmvc-2027/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://awsaf49.github.io/paperrush/conferences/emnlp-2027/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://awsaf49.github.io/paperrush/conferences/neurips-2027/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -142,6 +137,11 @@
   </url>
   <url>
     <loc>https://awsaf49.github.io/paperrush/conferences/iccv-2029/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://awsaf49.github.io/paperrush/conferences/bmvc-2028/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
